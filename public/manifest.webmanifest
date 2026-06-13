@@ -1,0 +1,9 @@
+{
+  "name": "Questify Tracker",
+  "short_name": "Questify",
+  "description": "A bright local-first tracker for learning, projects, career growth, and fitness.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#dff5ff",
+  "theme_color": "#10bdb4"
+}
